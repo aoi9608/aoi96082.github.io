@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>CarryIt</title>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body onload="init()">
+    <canvas id="soko" width="800" height="440"></canvas>
+    <table>
+      <tr>
+        <td></td>
+        <td><button onclick="mykeydown({ keyCode: 38 })">U</button></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><button onclick="mykeydown({ keyCode: 37 })">L</button></td>
+        <td></td>
+        <td><button onclick="mykeydown({ keyCode: 39 })">R</button></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><button onclick="mykeydown({ keyCode: 40 })">D</button></td>
+        <td></td>
+      </tr>
+    </table>
+    <img id="imgWall" src="img/imgWall.png" style="display: none">
+    <img id="imgGoal" src="img/imgGoal.png" style="display: none">
+    <img id="imgWorker" src="img/imgWorker.png" style="display: none">
+    <img id="imgLuggage" src="img/imgLuggage.png" style="display: none">
+  </body>
+</html>
